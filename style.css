@@ -1,0 +1,295 @@
+body{
+    background-color: rgba(32, 44, 54, 1);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Nunito Sans", sans-serif;
+    text-decoration: none;
+}
+.container{
+    max-width: 1280px;
+    width: 100%;
+    margin: 0 auto;
+}
+.ota{
+    background-color: rgba(43, 56, 68, 1);
+    padding: 23px 81px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.left{
+    font-weight: 800;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: white;
+}
+.right{
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: white;
+}
+.top{
+    margin-top: 48px;
+    margin-left: 93px;
+    margin-bottom: 48px;
+    display: flex;
+    align-items: center;
+}
+.wow{
+    background-color: rgba(43, 56, 68, 1);background-color: rgba(43, 56, 68, 1);
+    padding-left: 32px;
+    padding-top: 18px;
+    padding-bottom: 19px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    display: flex;
+    align-items: center;
+}
+.search{
+    color: white;
+    font-size: 14px;
+    padding: 18px 270px 18px 24px;
+    background-color: rgba(43, 56, 68, 1);
+    border-top-right-radius: 5px;
+    border-bottom-right-radius: 5px;
+    border: none;
+}
+.jjk{
+    color: white;
+    font-size: 17.5px;
+}
+.oxiri{
+    max-width: 1280px;
+    width: 100%;
+    height: 747px;
+}
+.cards1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 74px;
+    row-gap: 50px;
+    margin-bottom: 161px;
+}
+.cards2{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    column-gap: 74px;
+    row-gap: 50px;
+    margin-bottom: 131px;
+}
+.card{
+    background-color: rgba(43, 56, 68, 1);
+    border-radius: 5px;
+    max-width: 264px;
+    width: 100%;
+    height: 250px;
+    box-shadow: 0px 0px 7px 2px rgba(0, 0, 0, 0.0294);
+    img{
+        width: 100%;
+        border-top-right-radius: 5px;
+        border-top-left-radius: 5px;
+    }
+    h3{
+        margin: 32px 94px;
+        color: white;
+    }
+}
+.card2{
+    background-color: rgba(43, 56, 68, 1);
+    border-radius: 5px;
+    max-width: 264px;
+    width: 100%;
+    height: 250px;
+    box-shadow: 0px 0px 7px 2px rgba(0, 0, 0, 0.0294);
+    img{
+        max-width: 264px;
+        width: 100%;
+        border-top-right-radius: 5px;
+        border-top-left-radius: 5px;
+    }
+    h3{
+        margin: 29px 20px;
+        color: white;
+    }
+}
+.card3{
+    background-color: rgba(43, 56, 68, 1);
+    border-radius: 5px;
+    max-width: 264px;
+    width: 100%;
+    height: 250px;
+    box-shadow: 0px 0px 7px 2px rgba(0, 0, 0, 0.0294);
+    img{
+        width: 100%;
+        height: 160px;
+        border-top-right-radius: 5px;
+        border-top-left-radius: 5px;
+    }
+    h3{
+        margin: 20px 103px 44px 107px;
+        color: white;
+    }
+}
+.card4{
+    background-color: rgba(43, 56, 68, 1);
+    border-radius: 5px;
+    max-width: 264px;
+    width: 100%;
+    height: 250px;
+    box-shadow: 0px 0px 7px 2px rgba(0, 0, 0, 0.0294);
+    img{
+        width: 100%;
+        border-top-right-radius: 5px;
+        border-top-left-radius: 5px;
+    }
+    h3{
+        margin: 20px 80px 44px 80px;
+        color: white;
+    }
+}
+.card5{
+    background-color: rgba(43, 56, 68, 1);
+    border-radius: 5px;
+    max-width: 264px;
+    width: 100%;
+    height: 250px;
+    box-shadow: 0px 0px 7px 2px rgba(0, 0, 0, 0.0294);
+    img{
+        width: 100%;
+        border-top-right-radius: 5px;
+        border-top-left-radius: 5px;
+    }
+    h3{
+        margin: 20px 69px 44px 69px;
+        color: white;
+    }
+}
+.card6{
+    background-color: rgba(43, 56, 68, 1);
+    border-radius: 5px;
+    max-width: 264px;
+    width: 100%;
+    height: 250px;
+    box-shadow: 0px 0px 7px 2px rgba(0, 0, 0, 0.0294);
+    img{
+        width: 100%;
+        border-top-right-radius: 5px;
+        border-top-left-radius: 5px;
+    }
+    h3{
+        margin: 20px 104px 44px 95px;
+        color: white;
+    }
+}
+.card7{
+    background-color: rgba(43, 56, 68, 1);
+    border-radius: 5px;
+    max-width: 264px;
+    width: 100%;
+    height: 250px;
+    box-shadow: 0px 0px 7px 2px rgba(0, 0, 0, 0.0294);
+    img{
+        width: 100%;
+        border-top-right-radius: 5px;
+        border-top-left-radius: 5px;
+    }
+    h3{
+        margin: 20px 102px 44px 101px;
+        color: white;
+    }
+}
+@media(max-width:835px){
+    header{
+        max-width: 834px;
+        width: 100%;
+    }
+    .container{
+        max-width: 768px;
+    }
+    .right{
+        font-size: 18px;
+    }
+    .left{
+        font-weight: 800;
+        font-size: 18px;
+        line-height: 100%;
+        letter-spacing: 0px;
+    }
+    .top{
+        margin-left: 0;
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        height: 101px;
+        max-width: 758px;
+        height: 101px;
+        .wow{
+            justify-content: center;
+            padding-top: 34px;
+            padding-left: 51px;
+            padding-bottom: 26px;
+            margin-top: 58px;
+            margin-bottom: 58px;
+            margin-left: 34px;
+            img{
+                height: 40px;
+                max-width: 40px;
+            }
+        }
+        input{
+            padding: 41px 432px 40px 27px;
+        }
+    }
+    .cards1{
+        justify-content: space-between;
+    }
+}
+@media(max-width:375px){
+    .container{
+        max-width: 343px;
+        width: 100%;
+    }
+    header{
+        max-width: 375px;
+        width: 100%;
+        margin: 0 auto;
+    }
+    .right{
+        font-size: 12px;
+    }
+    .left{
+        font-size: 14px;
+    }
+    .top{
+        max-width: 343px;
+        width: 100%;
+    }
+    .top input{
+        max-width: 343px;
+        height: 48px;
+        padding: 14px 153px 14px 26px;
+    }
+    .top .wow{
+        padding-left: 32px;
+        padding-top: 16px;
+        padding-bottom: 16px;
+        img{
+            max-width: 15.55555534362793px;
+            height: 15.55555534362793px;
+        }
+    }
+    .ota{
+        padding: 30px 16px;
+    }
+    .cards1{
+        justify-content: center;
+    }
+}
